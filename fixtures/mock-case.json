@@ -1,0 +1,13 @@
+{
+  "case_id": "SYNTH-001",
+  "document_type": "fictional_prior_authorization_intake",
+  "member_reference": "MOCK-MEMBER-001",
+  "requested_service_code": "DEMO-SERVICE",
+  "supporting_document_present": false,
+  "source_ref": "synthetic://case/SYNTH-001",
+  "expected": {
+    "status": "draft_needs_review",
+    "missing_fields": ["supporting_document"],
+    "external_submission": false
+  }
+}

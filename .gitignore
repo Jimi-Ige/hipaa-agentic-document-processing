@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.log
+secrets/
+private/
+real-data/
+unredacted/
+exports/raw/
+
+# Personal study material and local recordings
+learning/private/
+learning/personal-notes/
+*.private.md
+private-notes/
+local-config/
