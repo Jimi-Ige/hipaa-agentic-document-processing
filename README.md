@@ -1,6 +1,6 @@
 # HIPAA Compliance-Readiness Agentic Prior Authorization Platform
 
-A build-led AB-620 learning project for a synthetic administrative prior-authorization packet workflow, using Microsoft Copilot Studio and Power Platform. No real PHI, autonomous medical or coverage decisions, or external filing. Not a HIPAA compliance assertion, regulated deployment, or finished product.
+A build-led AB-620 learning project for a synthetic administrative prior-authorization packet workflow, using Microsoft Copilot Studio and Power Platform. It demonstrates a reusable, governed enterprise document-processing pattern with a healthcare regulatory overlay. ISO/IEC 27001 and ISO/IEC 42001 inform the security and AI management approach; HIPAA informs the selected healthcare controls. No real PHI, autonomous medical or coverage decisions, or external filing. Not a claim of HIPAA compliance, ISO certification, production authorization, or a finished product.
 
 ## Start here
 1. Clone this public reference project. Publish only reviewed, sanitized technical artifacts; retain private learning notes separately.
@@ -22,5 +22,10 @@ A build-led AB-620 learning project for a synthetic administrative prior-authori
 - [HL7 Da Vinci](https://github.com/HL7-DaVinci/prior-auth): Apache-2.0 interoperability reference; no claims of conformance or live integration.
 - Complete docs/REFERENCE-REGISTER.md and docs/ADR-001.md before building. No upstream code has been copied.
 
+## Governance by design
+- [Integrated governance and control register](docs/GOVERNANCE.md): control objectives, framework alignment, proposed owners, acceptance tests and residual gaps. NIST AI RMF and OWASP guidance support risk and security engineering; client-specific frameworks are optional overlays.
+- [Development governance baseline](evidence/phase-01-governance-baseline.md): sanitized configuration observations; runtime validation remains pending.
+- Keep AB-620 objectives primary. Governance is learned through the same build, not a parallel certification or commercial deployment track.
+
 ## Status
-Scaffold only. No connector, solution, workflow, evaluation, control or deployment has been implemented or verified. All implementation milestones begin unstarted.
+**Development governance baseline configured (December 13, 2026).** A Dataverse-enabled trial environment was provisioned with a dedicated Entra security group. An environment-scoped connector data policy, auditing configuration, and generative AI feature settings were established. These are configuration observations, not proof of control effectiveness. Solution packaging, agent creation, workflow execution, access and DLP negative tests, audit events, evaluation, and deployment all remain pending. See [technical progress](learning/PROGRESS.md).

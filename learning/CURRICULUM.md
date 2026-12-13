@@ -1,6 +1,22 @@
 # AB-620 build-along curriculum: Phase 0 + six implementation phases
 
-The capstone scope is synthetic prior-authorization administrative packet preparation, not decision automation. Verify current Microsoft Learn references and feature availability before each lab. All tasks are uncompleted. Use AGENTS.md for the tutoring loop.
+The capstone scope is synthetic prior-authorization administrative packet preparation, not decision automation. Verify current Microsoft Learn references and feature availability before each lab. Check learning/PROGRESS.md and the relevant evidence record for observed technical milestones; unchecked curriculum tasks remain incomplete unless their acceptance criteria are met. Use AGENTS.md for the tutoring loop.
+
+## Compliance-by-design learning overlay
+
+AB-620 is the primary objective. Integrate approximately 5–10-minute applied governance explainers into relevant existing labs; no additional certification track, new exam objectives, extra vertical, or parallel platform build. Explain which requirement actually applies, what the configured control does, what test could establish effectiveness, and what gaps remain. Maintain [the unified control register](../docs/GOVERNANCE.md), rather than creating separate controls for each framework.
+
+| Phase | Compliance explainer (within the existing timebox) | Evidence |
+|---|---|---|
+| 0 | ISO 27001 ISMS, ISO 42001 AIMS, scoped HIPAA applicability; risk and AI impact assessment | Scope, non-goals, reference register, architecture decision; initial risk/control entries |
+| 1 | Environment security, data separation, connector policy, logging, data movement and observability; preventive vs detective controls | [Observed development governance baseline](../evidence/phase-01-governance-baseline.md); then agent identity, safe configuration and memory/channel evidence |
+| 2 | Minimum necessary and data classification; segregation of duties, human oversight, integrity, exception handling and audit trace | Access/field matrix; synthetic cases; workflow approval and negative tests; audited changes |
+| 3 | Service/supplier and tool-authorization risks; identity delegation, least privilege, external connectors/MCP and data boundaries | Connection inventory, tool contracts, authorization tests and supplier/feature assumptions; no real PHI |
+| 4 | Bounded autonomy and inter-agent trust; delegation, privilege abuse and cascading failures | Specialist boundaries, routing/authorization tests, failure containment |
+| 5 | AI lifecycle evaluation; reliability, prompt manipulation, data leakage, critical-control failures and documented release decision | Versioned synthetic evaluations and critical-control gates, traceable results |
+| 6 | Change control, ALM, monitoring and risk acceptance; prepare a control applicability rationale (not a formal SoA or audit) | Versioned solution/evidence where supported, release/rollback gate, residual risks, ownership and reassessment triggers |
+
+At the end of each phase, recap actual learning and observed limitations and ask fresh 5–8 scenario questions, primarily AB-620, with one or two applied governance questions when relevant. Reconcile any gaps before advancing. Keep scores and personal study notes private.
 
 ## Phase 0 — Reference architecture and repository reconnaissance (3–5h)
 

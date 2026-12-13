@@ -1,10 +1,10 @@
 # Technical milestone status
-Initial state: scaffold created; all labs not started. No tenant access, test results or completion assumed. This is a public technical tracker, not a personal study record. Update only with evidence. Status: Not started / In progress / Blocked / Reviewed only / Demonstrated. Add a note under each row's evidence if unavailable; never count a walkthrough as demonstrated.
+Initial scaffold created, then a development governance baseline was configured. Configuration evidence is distinguished from runtime tests and full lab acceptance. This is a public technical tracker, not a personal study record. Update only with evidence. Status: Not started / In progress / Blocked / Reviewed only / Demonstrated. Add a note under each row's evidence if unavailable; never count a walkthrough as demonstrated.
 
 | Lab | Topic | Status | Sanitized evidence / technical limitation |
 |---|---|---|---|
-| 0.1 | Reference architecture reconnaissance | Not started | |
-| 1.1 | Sandbox and architecture | Not started | |
+| 0.1 | Reference architecture reconnaissance | In progress | Initial reuse and security considerations identified; formal register, ADR and prerequisite acceptance require reconciliation. |
+| 1.1 | Sandbox and architecture | In progress | Dataverse trial provisioned; dedicated group, scoped connector policy, audit configuration and AI settings recorded in [baseline](../evidence/phase-01-governance-baseline.md). Solution/data architecture and functional control tests pending. |
 | 1.2 | Primary agent | Not started | |
 | 1.3 | Memory and channel | Not started | |
 | 2.1 | Workflow contracts | Not started | |
@@ -26,4 +26,4 @@ Initial state: scaffold created; all labs not started. No tenant access, test re
 Add individual objective IDs with sanitized technical evidence references and remaining implementation limitations after each lab. Keep individual quiz scores, teach-backs and study reflections in a separate private workspace. A lab can demonstrate some objectives and leave others blocked.
 
 ## Next
-Lab 0.1. Compare references, fill reference register, reuse matrix and ADR-001. Proceed to 1.1 only after architecture and scope review. Do not provision paid resources until authorized.
+Reconcile missing Lab 0.1 prerequisite evidence without repeating established configuration. Resume Lab 1.1 at solution creation, data model, SharePoint and access/architecture design once scope and reference reuse are reviewed. Lab 1.2 and 1.3 remain pending; the governance baseline alone does not complete Phase 1. Confirm trial expiry and preserve exportable artifacts. Do not provision paid resources until authorized.
