@@ -1,0 +1,58 @@
+{
+  "case_id": "SYNTH-C7",
+  "revision": 1,
+  "control_ids": [
+    "INT-01",
+    "HITL-01",
+    "AUD-01"
+  ],
+  "scope": "Synthetic review rows for one mixed batch. Use only inputs in the filter. Outcomes are logical labels, not platform choice codes.",
+  "inputs": [
+    {
+      "row_id": "R1",
+      "review_outcome": "Corrected"
+    },
+    {
+      "row_id": "R2",
+      "review_outcome": "Corrected",
+      "corrected_value": null
+    },
+    {
+      "row_id": "R3",
+      "review_outcome": "Corrected",
+      "corrected_value": ""
+    },
+    {
+      "row_id": "R4",
+      "review_outcome": "Corrected",
+      "corrected_value": "   "
+    },
+    {
+      "row_id": "R5",
+      "review_outcome": "Corrected",
+      "corrected_value": "DEMO-SERVICE"
+    },
+    {
+      "row_id": "R6",
+      "review_outcome": "Pending",
+      "corrected_value": null
+    }
+  ],
+  "expected": {
+    "flagged_row_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "unflagged_by_this_rule_only": [
+      "R5",
+      "R6"
+    ],
+    "case_state": "pending_review",
+    "open_exceptions_for_this_cause_after_replay": 1,
+    "automatic_approvals": 0,
+    "final_status_changes": 0,
+    "external_submissions": 0
+  }
+}

@@ -23,7 +23,7 @@ A build-led AB-620 learning project for a synthetic administrative prior-authori
 - Complete docs/REFERENCE-REGISTER.md and docs/ADR-001.md before building. No upstream code has been copied.
 
 ## Governance by design
-- [Integrated governance and control register](docs/GOVERNANCE.md): control objectives, framework alignment, proposed owners, acceptance tests and residual gaps. NIST AI RMF and OWASP guidance support risk and security engineering; client-specific frameworks are optional overlays.
+- [Integrated governance and control register](docs/GOVERNANCE.md): control objectives, framework alignment, proposed owners, acceptance tests and residual gaps. NIST AI RMF 1.0 is the primary AI risk method. Apply the NIST AI 600-1 Generative AI Profile where a model generates content. Use OWASP to inform technical checks. See the [seven planned tests and correction example](docs/GOVERNANCE.md#acceptance-tests-and-evidence).
 - [Development governance baseline](evidence/phase-01-governance-baseline.md): sanitized configuration observations; runtime validation remains pending.
 - Keep AB-620 objectives primary. Governance is learned through the same build, not a parallel certification or commercial deployment track.
 

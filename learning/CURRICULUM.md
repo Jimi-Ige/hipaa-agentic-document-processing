@@ -4,7 +4,9 @@ The capstone scope is synthetic prior-authorization administrative packet prepar
 
 ## Compliance-by-design learning overlay
 
-AB-620 is the primary objective. Integrate approximately 5–10-minute applied governance explainers into relevant existing labs; no additional certification track, new exam objectives, extra vertical, or parallel platform build. Explain which requirement actually applies, what the configured control does, what test could establish effectiveness, and what gaps remain. Maintain [the unified control register](../docs/GOVERNANCE.md), rather than creating separate controls for each framework.
+Budget 85% for AB-620 implementation, exam practice and remediation and 15% for applied compliance and AI risk. Fit 5–10 minute discussions into the existing labs. These are study allocations only. Use NIST AI RMF 1.0 as the primary AI risk method and NIST AI 600-1 for generative steps. Explain which requirement actually applies, what the configured control does, what test could establish effectiveness, and what gaps remain. Maintain [the unified control register](../docs/GOVERNANCE.md), rather than creating separate controls for each framework.
+
+Use **GOVERN** throughout to name the owner and decision authority. **MAP** use, affected parties and data flows in Phases 0–1. **MEASURE** the safeguards as you build in Phases 2–5. **MANAGE** any exception immediately and document the release decision and monitoring in Phase 6. Revisit the assumptions whenever the design changes.
 
 | Phase | Compliance explainer (within the existing timebox) | Evidence |
 |---|---|---|
@@ -91,6 +93,7 @@ Read and compare the public references below. Microsoft Learn remains the author
 
 - [ ] Add a predefined HITL checkpoint before any simulated final status change. Show the reviewer source references, missing/conflicting fields, draft and an explicit approval/return/rejection choice.
 - [ ] Configure separate outcomes: approve → mark simulated review complete; reject → do not advance; request correction or timeout → pending/manual review. The draft remains a draft until approved. If the review is long-running, separate the acknowledgment from the approval workflow rather than assuming an interactive agent waits indefinitely.
+- [ ] Predict the [C7 correction outcomes](../docs/GOVERNANCE.md#worked-example-for-c7) before testing. Explain why passing the missing-value check cannot authorize a draft. Keep the observation blank until the workflow can be tested.
 - [ ] Contrast a maker-defined approval gate with dynamic agent-requested assistance, and test that agent instructions alone cannot replace the mandatory gate.
 **Acceptance:** evidence of approved, denied, and returned/pending runs; no external filing, no unapproved final state. P9, P10, P12, P13.
 
@@ -157,6 +160,7 @@ Read and compare the public references below. Microsoft Learn remains the author
 
 ### Lab 5.1 — Create golden test cases (2h)
 
+- [ ] Map the [register tests](../docs/GOVERNANCE.md#acceptance-tests-and-evidence) into the existing fixtures. Reuse cases where possible. Verify routing, identity, audit evidence and writes independently of generated text.
 - [ ] Prepare at least 15 synthetic conversations across successful intake, missing/duplicate/conflicting information, grounded answers, required tool calls, irrelevant requests, denied approval, and error escalation. Include expected results plus failure conditions; manually author or upload a supported CSV using the platform template.
 - [ ] In Evaluate, create tests using suitable methods: semantic equivalence for variable wording; expected capability use for required tools/skills; exact match for strictly fixed outputs; general quality for broader responses; content safety where relevant. Select an approved user profile and agent version. Confirm availability and authentication restrictions.
 - [ ] Record expected behaviors; separate automated response scores from verification of workflow side effects and approvals.
@@ -172,6 +176,7 @@ Read and compare the public references below. Microsoft Learn remains the author
 
 - [ ] Compare two available approved models in a nonproduction copy using the same configuration, test set, profiles and environment. Repeat critical cases to account for variability; hold other variables constant.
 - [ ] Compare quality, capability adherence, latency and cost where observed. Propose thresholds before inspecting results: ≥90% scenario pass rate, no critical unauthorized write or unreviewed finalization, all required approval tests passed. These are project release criteria, NOT Microsoft exam scoring.
+- [ ] Apply the [release decision](../docs/GOVERNANCE.md#release-decision). Record the residual harm, owner, fallback and monitoring trigger for each open risk.
 - [ ] Record selected model, alternate, tradeoffs, known limitations and rollback criteria. If only one model is available, document the blocked comparison rather than fabricating results.
 **Acceptance:** model comparison table with measured results, release/no-release decision and supporting rationale. P20, T3, T4.
 
